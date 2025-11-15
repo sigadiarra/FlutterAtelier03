@@ -33,9 +33,7 @@ class MainApp extends StatelessWidget {
               SizedBox(height: 20),
 
               Image.network(
-                'https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d'
-,
-          
+                'https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d',
                 width: 200,
               ),
 
@@ -45,6 +43,27 @@ class MainApp extends StatelessWidget {
                 "Nous allons construire une interface tout en s'amusant !",
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 16),
+              ),
+
+              SizedBox(height: 30),
+
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  ElevatedButton(
+                    onPressed: () {
+                      print(' Tu as clique sur Commencer ');
+                    },
+                    child: Text('Commencer'),
+                  ),
+                  SizedBox(width: 20),
+                  ElevatedButton(
+                    onPressed: () {
+                      print(' Tu as clique sur En savoir plus ');
+                    },
+                    child: Text('En savoir plus'),
+                  ),
+                ],
               ),
             ],
           ),
